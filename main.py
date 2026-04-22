@@ -1,5 +1,3 @@
-from dotenv import load_dotenv
-
 from DeepfakeDetection import logger
 from DeepfakeDetection.pipeline.stage_01_data_ingestion import DataIngestionPipeline
 from DeepfakeDetection.pipeline.stage_02_data_preprocessing import (

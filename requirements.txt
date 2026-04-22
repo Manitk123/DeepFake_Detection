@@ -34,3 +34,4 @@ notebook
 python-box
 tqdm
 ensure
+-e .
